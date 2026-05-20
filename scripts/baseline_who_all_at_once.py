@@ -151,10 +151,12 @@ def main():
                     help="If set, only run discriminator at this index. Default: all.")
     ap.add_argument("--output-root", default=None,
                     help="Default: data/baselines/who_all_at_once/<subset>/")
-    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--limit", type=int, default=0,
+                    help="evaluate only first N traces")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--max-tokens", type=int, default=1024)
-    ap.add_argument("--resume", action="store_true")
+    ap.add_argument("--resume", action="store_true",
+                    help="skip traces already present in output JSON")
     args = ap.parse_args()
 
     is_handcrafted = (args.subset == "Hand-Crafted")
@@ -180,7 +182,8 @@ def main():
         existing = []
         done_ids = set()
         if args.resume and out_path.exists():
-            existing = json.load(open(out_path))
+            with open(out_path) as f:
+                existing = json.load(f)
             done_ids = {r["trace_id"] for r in existing}
             print(f"  resume: {len(done_ids)} traces already done in {out_path.name}")
 

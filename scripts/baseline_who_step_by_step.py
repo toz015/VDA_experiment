@@ -145,7 +145,8 @@ def main():
         existing = []
         done_ids = set()
         if args.resume and out_path.exists():
-            existing = json.load(open(out_path))
+            with open(out_path) as f:
+                existing = json.load(f)
             done_ids = {r["trace_id"] for r in existing}
             print(f"  resume: {len(done_ids)} traces already done in {out_path.name}")
 
