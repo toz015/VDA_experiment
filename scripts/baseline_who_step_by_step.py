@@ -30,7 +30,7 @@ from typing import Dict, List
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
-from _who_baseline_common import ChatModel, VertexJSONChat, VertexMaaSChat, build_chat, load_subset_rows  # noqa: E402,F401
+from _who_baseline_common import ChatModel, build_chat, load_subset_rows  # noqa: E402
 
 
 # ---------------------------------------------------------------------------
