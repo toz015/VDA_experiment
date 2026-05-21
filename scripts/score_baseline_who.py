@@ -122,22 +122,22 @@ def raw_ensemble_acc(subset: str):
     files = sorted(rdir.glob("*.npz"), key=lambda p: int(p.stem))
     K, per_disc, ens, n, mids = None, None, 0, 0, None
     for f in files:
-        z = np.load(f, allow_pickle=True)
-        ms = z["mistake_step"].item() if hasattr(z["mistake_step"], "item") else z["mistake_step"]
-        if ms is None:
-            continue
-        gt = int(ms)
-        theta = np.asarray(z["theta_hat"], dtype=np.float64)
-        if K is None:
-            K = theta.shape[0]
-            per_disc = np.zeros(K, dtype=int)
-            mids = [str(m) for m in z["model_ids"]]
-        n += 1
-        for k in range(K):
-            if int(np.argmax(theta[k])) == gt:
-                per_disc[k] += 1
-        if int(np.argmax(theta.mean(axis=0))) == gt:
-            ens += 1
+        with np.load(f, allow_pickle=True) as z:
+            ms = z["mistake_step"].item() if hasattr(z["mistake_step"], "item") else z["mistake_step"]
+            if ms is None:
+                continue
+            gt = int(ms)
+            theta = np.asarray(z["theta_hat"], dtype=np.float64)
+            if K is None:
+                K = theta.shape[0]
+                per_disc = np.zeros(K, dtype=int)
+                mids = [str(m) for m in z["model_ids"]]
+            n += 1
+            for k in range(K):
+                if int(np.argmax(theta[k])) == gt:
+                    per_disc[k] += 1
+            if int(np.argmax(theta.mean(axis=0))) == gt:
+                ens += 1
     return mids, per_disc, ens, n
 
 
@@ -164,7 +164,7 @@ def print_method(subset: str, method: str):
 
     if len(baselines) >= 2:
         if method == "step_by_step":
-            for M in (1, 2, len(baselines)):
+            for M in sorted({1, 2, len(baselines)}):
                 agg = first_yes_majority(baselines, M)
                 n = len(agg)
                 h = sum(1 for r in agg if r["predicted_step"] == r["gt_step"])
