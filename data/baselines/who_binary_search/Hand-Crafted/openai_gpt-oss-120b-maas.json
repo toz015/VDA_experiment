@@ -1,0 +1,2037 @@
+[
+  {
+    "trace_id": 0,
+    "gt_step": 3,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 32,
+    "predicted_agent": "FileSurfer",
+    "n_queries": 6,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 66,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 33,
+        "answer": ""
+      },
+      {
+        "start": 17,
+        "end": 33,
+        "answer": ""
+      },
+      {
+        "start": 26,
+        "end": 33,
+        "answer": ""
+      },
+      {
+        "start": 30,
+        "end": 33,
+        "answer": ""
+      },
+      {
+        "start": 32,
+        "end": 33,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 1,
+    "gt_step": 9,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 88,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 6,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 90,
+        "answer": ""
+      },
+      {
+        "start": 46,
+        "end": 90,
+        "answer": ""
+      },
+      {
+        "start": 69,
+        "end": 90,
+        "answer": ""
+      },
+      {
+        "start": 80,
+        "end": 90,
+        "answer": ""
+      },
+      {
+        "start": 86,
+        "end": 90,
+        "answer": ""
+      },
+      {
+        "start": 86,
+        "end": 88,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 2,
+    "gt_step": 8,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 31,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 6,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 82,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 41,
+        "answer": ""
+      },
+      {
+        "start": 21,
+        "end": 41,
+        "answer": ""
+      },
+      {
+        "start": 21,
+        "end": 31,
+        "answer": ""
+      },
+      {
+        "start": 27,
+        "end": 31,
+        "answer": ""
+      },
+      {
+        "start": 30,
+        "end": 31,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 3,
+    "gt_step": 15,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 12,
+    "predicted_agent": "WebSurfer",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 20,
+        "answer": ""
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "answer": ""
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "answer": ""
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "answer": "upper half"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 4,
+    "gt_step": 12,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 8,
+    "predicted_agent": "WebSurfer",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 16,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 8,
+        "answer": ""
+      },
+      {
+        "start": 5,
+        "end": 8,
+        "answer": ""
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 5,
+    "gt_step": 5,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 0,
+    "predicted_agent": "human",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 7,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 6,
+    "gt_step": 8,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 13,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 2,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 24,
+        "answer": ""
+      },
+      {
+        "start": 13,
+        "end": 24,
+        "answer": "<error: APIConnectionError('Connection error.')>"
+      }
+    ]
+  },
+  {
+    "trace_id": 7,
+    "gt_step": 4,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 0,
+    "predicted_agent": "human",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 128,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 64,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 32,
+        "answer": "<error: AuthenticationError(\"Error code: 401 - [{'error': {'code': 401, 'message': 'Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'method': 'google.cloud.aiplatform.v1.PredictionService.ChatCompletions', 'service': 'aiplatform.googleapis.com'}}]}}]\")>"
+      }
+    ]
+  },
+  {
+    "trace_id": 8,
+    "gt_step": 8,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 9,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 36,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 18,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 9,
+        "answer": ""
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": ""
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 9,
+    "gt_step": 16,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 16,
+    "predicted_agent": "WebSurfer",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 16,
+        "answer": "lower half"
+      },
+      {
+        "start": 9,
+        "end": 16,
+        "answer": ""
+      },
+      {
+        "start": 13,
+        "end": 16,
+        "answer": ""
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 10,
+    "gt_step": 4,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 32,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 6,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 58,
+        "answer": ""
+      },
+      {
+        "start": 30,
+        "end": 58,
+        "answer": "upper half"
+      },
+      {
+        "start": 30,
+        "end": 44,
+        "answer": ""
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "answer": "upper half"
+      },
+      {
+        "start": 30,
+        "end": 33,
+        "answer": ""
+      },
+      {
+        "start": 32,
+        "end": 33,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 11,
+    "gt_step": 4,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 18,
+    "predicted_agent": "Orchestrator (-> WebSurfer)",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 24,
+        "answer": "lower half"
+      },
+      {
+        "start": 13,
+        "end": 24,
+        "answer": "upper half"
+      },
+      {
+        "start": 13,
+        "end": 18,
+        "answer": ""
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 12,
+    "gt_step": 51,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 33,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 6,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 66,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 33,
+        "answer": "lower half"
+      },
+      {
+        "start": 17,
+        "end": 33,
+        "answer": ""
+      },
+      {
+        "start": 26,
+        "end": 33,
+        "answer": ""
+      },
+      {
+        "start": 30,
+        "end": 33,
+        "answer": ""
+      },
+      {
+        "start": 32,
+        "end": 33,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 13,
+    "gt_step": 9,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 10,
+    "predicted_agent": "Orchestrator (-> WebSurfer)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 43,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 21,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 10,
+        "answer": "lower half"
+      },
+      {
+        "start": 6,
+        "end": 10,
+        "answer": ""
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 14,
+    "gt_step": 5,
+    "gt_agent": "FileSurfer",
+    "predicted_step": 29,
+    "predicted_agent": "Assistant",
+    "n_queries": 7,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 122,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 61,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 30,
+        "answer": ""
+      },
+      {
+        "start": 16,
+        "end": 30,
+        "answer": ""
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "answer": ""
+      },
+      {
+        "start": 28,
+        "end": 30,
+        "answer": "upper half"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 15,
+    "gt_step": 32,
+    "gt_agent": "FileSurfer",
+    "predicted_step": 30,
+    "predicted_agent": "Orchestrator (-> FileSurfer)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 32,
+        "answer": "lower half"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "answer": ""
+      },
+      {
+        "start": 25,
+        "end": 32,
+        "answer": ""
+      },
+      {
+        "start": 29,
+        "end": 32,
+        "answer": ""
+      },
+      {
+        "start": 29,
+        "end": 30,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 16,
+    "gt_step": 82,
+    "gt_agent": "Assistant",
+    "predicted_step": 99,
+    "predicted_agent": "Orchestrator (-> WebSurfer)",
+    "n_queries": 7,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 120,
+        "answer": "lower half"
+      },
+      {
+        "start": 61,
+        "end": 120,
+        "answer": "lower half"
+      },
+      {
+        "start": 91,
+        "end": 120,
+        "answer": ""
+      },
+      {
+        "start": 91,
+        "end": 105,
+        "answer": ""
+      },
+      {
+        "start": 99,
+        "end": 105,
+        "answer": ""
+      },
+      {
+        "start": 99,
+        "end": 102,
+        "answer": "upper half"
+      },
+      {
+        "start": 99,
+        "end": 100,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 17,
+    "gt_step": 9,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 31,
+    "predicted_agent": "Orchestrator (termination condition)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 31,
+        "answer": ""
+      },
+      {
+        "start": 16,
+        "end": 31,
+        "answer": ""
+      },
+      {
+        "start": 24,
+        "end": 31,
+        "answer": ""
+      },
+      {
+        "start": 28,
+        "end": 31,
+        "answer": ""
+      },
+      {
+        "start": 30,
+        "end": 31,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 18,
+    "gt_step": 4,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 44,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 50,
+        "answer": "lower half"
+      },
+      {
+        "start": 26,
+        "end": 50,
+        "answer": "lower half"
+      },
+      {
+        "start": 39,
+        "end": 50,
+        "answer": ""
+      },
+      {
+        "start": 39,
+        "end": 44,
+        "answer": "lower half"
+      },
+      {
+        "start": 42,
+        "end": 44,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 19,
+    "gt_step": 12,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 1,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 28,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 14,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 7,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 20,
+    "gt_step": 5,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 81,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 7,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 112,
+        "answer": ""
+      },
+      {
+        "start": 57,
+        "end": 112,
+        "answer": ""
+      },
+      {
+        "start": 57,
+        "end": 84,
+        "answer": ""
+      },
+      {
+        "start": 71,
+        "end": 84,
+        "answer": ""
+      },
+      {
+        "start": 78,
+        "end": 84,
+        "answer": ""
+      },
+      {
+        "start": 78,
+        "end": 81,
+        "answer": ""
+      },
+      {
+        "start": 80,
+        "end": 81,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 21,
+    "gt_step": 24,
+    "gt_agent": "Websurfer",
+    "predicted_step": 114,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 7,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 129,
+        "answer": ""
+      },
+      {
+        "start": 65,
+        "end": 129,
+        "answer": "lower half"
+      },
+      {
+        "start": 98,
+        "end": 129,
+        "answer": ""
+      },
+      {
+        "start": 114,
+        "end": 129,
+        "answer": ""
+      },
+      {
+        "start": 114,
+        "end": 121,
+        "answer": ""
+      },
+      {
+        "start": 114,
+        "end": 117,
+        "answer": ""
+      },
+      {
+        "start": 114,
+        "end": 115,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 22,
+    "gt_step": 32,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 40,
+    "predicted_agent": "WebSurfer",
+    "n_queries": 7,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 129,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 64,
+        "answer": ""
+      },
+      {
+        "start": 33,
+        "end": 64,
+        "answer": ""
+      },
+      {
+        "start": 33,
+        "end": 48,
+        "answer": ""
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "answer": ""
+      },
+      {
+        "start": 37,
+        "end": 40,
+        "answer": ""
+      },
+      {
+        "start": 39,
+        "end": 40,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 23,
+    "gt_step": 4,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 60,
+    "predicted_agent": "Orchestrator (-> WebSurfer)",
+    "n_queries": 7,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 85,
+        "answer": ""
+      },
+      {
+        "start": 43,
+        "end": 85,
+        "answer": ""
+      },
+      {
+        "start": 43,
+        "end": 64,
+        "answer": ""
+      },
+      {
+        "start": 54,
+        "end": 64,
+        "answer": ""
+      },
+      {
+        "start": 60,
+        "end": 64,
+        "answer": ""
+      },
+      {
+        "start": 60,
+        "end": 62,
+        "answer": ""
+      },
+      {
+        "start": 60,
+        "end": 61,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 24,
+    "gt_step": 8,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 5,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 31,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 15,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 7,
+        "answer": ""
+      },
+      {
+        "start": 4,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 25,
+    "gt_step": 51,
+    "gt_agent": "Assistant",
+    "predicted_step": 12,
+    "predicted_agent": "WebSurfer",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 27,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 13,
+        "answer": ""
+      },
+      {
+        "start": 7,
+        "end": 13,
+        "answer": ""
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "answer": ""
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 26,
+    "gt_step": 16,
+    "gt_agent": "Assistant",
+    "predicted_step": 13,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 19,
+        "answer": ""
+      },
+      {
+        "start": 10,
+        "end": 19,
+        "answer": ""
+      },
+      {
+        "start": 10,
+        "end": 14,
+        "answer": ""
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 27,
+    "gt_step": 20,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 12,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 20,
+        "answer": ""
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "answer": ""
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "answer": ""
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "answer": ""
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 28,
+    "gt_step": 6,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 10,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 11,
+        "answer": ""
+      },
+      {
+        "start": 6,
+        "end": 11,
+        "answer": ""
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "answer": ""
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 29,
+    "gt_step": 1,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 3,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 2,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 4,
+        "answer": ""
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 30,
+    "gt_step": 12,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 12,
+    "predicted_agent": "Assistant",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 15,
+        "answer": ""
+      },
+      {
+        "start": 8,
+        "end": 15,
+        "answer": "lower half"
+      },
+      {
+        "start": 12,
+        "end": 15,
+        "answer": "upper half"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 31,
+    "gt_step": 4,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 4,
+    "predicted_agent": "WebSurfer",
+    "n_queries": 2,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 32,
+    "gt_step": 18,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 12,
+    "predicted_agent": "WebSurfer",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 19,
+        "answer": ""
+      },
+      {
+        "start": 10,
+        "end": 19,
+        "answer": ""
+      },
+      {
+        "start": 10,
+        "end": 14,
+        "answer": ""
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 33,
+    "gt_step": 8,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 1,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 8,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 34,
+    "gt_step": 39,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 104,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 7,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 123,
+        "answer": "lower half"
+      },
+      {
+        "start": 62,
+        "end": 123,
+        "answer": "lower half"
+      },
+      {
+        "start": 93,
+        "end": 123,
+        "answer": ""
+      },
+      {
+        "start": 93,
+        "end": 108,
+        "answer": ""
+      },
+      {
+        "start": 101,
+        "end": 108,
+        "answer": ""
+      },
+      {
+        "start": 101,
+        "end": 104,
+        "answer": "lower half"
+      },
+      {
+        "start": 103,
+        "end": 104,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 35,
+    "gt_step": 12,
+    "gt_agent": "Websurfer",
+    "predicted_step": 26,
+    "predicted_agent": "Orchestrator (-> WebSurfer)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 52,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 26,
+        "answer": "lower half"
+      },
+      {
+        "start": 14,
+        "end": 26,
+        "answer": ""
+      },
+      {
+        "start": 21,
+        "end": 26,
+        "answer": ""
+      },
+      {
+        "start": 24,
+        "end": 26,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 36,
+    "gt_step": 4,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 12,
+    "predicted_agent": "WebSurfer",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 20,
+        "answer": "lower half"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "answer": ""
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "answer": ""
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "answer": "upper half"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 37,
+    "gt_step": 12,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 10,
+    "predicted_agent": "Orchestrator (-> WebSurfer)",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 12,
+        "answer": ""
+      },
+      {
+        "start": 7,
+        "end": 12,
+        "answer": ""
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "answer": "upper half"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 38,
+    "gt_step": 32,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 78,
+    "predicted_agent": "WebSurfer",
+    "n_queries": 6,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 92,
+        "answer": ""
+      },
+      {
+        "start": 47,
+        "end": 92,
+        "answer": ""
+      },
+      {
+        "start": 70,
+        "end": 92,
+        "answer": ""
+      },
+      {
+        "start": 70,
+        "end": 81,
+        "answer": ""
+      },
+      {
+        "start": 76,
+        "end": 81,
+        "answer": "upper half"
+      },
+      {
+        "start": 76,
+        "end": 78,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 39,
+    "gt_step": 8,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 3,
+    "predicted_agent": "Orchestrator (-> WebSurfer)",
+    "n_queries": 2,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 40,
+    "gt_step": 8,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 4,
+    "predicted_agent": "WebSurfer",
+    "n_queries": 7,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 128,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 64,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 32,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 16,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 8,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 41,
+    "gt_step": 4,
+    "gt_agent": "FileSurfer",
+    "predicted_step": 23,
+    "predicted_agent": "FileSurfer",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 23,
+        "answer": ""
+      },
+      {
+        "start": 12,
+        "end": 23,
+        "answer": ""
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "answer": ""
+      },
+      {
+        "start": 21,
+        "end": 23,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 42,
+    "gt_step": 16,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 12,
+    "predicted_agent": "WebSurfer",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 30,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 15,
+        "answer": ""
+      },
+      {
+        "start": 8,
+        "end": 15,
+        "answer": ""
+      },
+      {
+        "start": 12,
+        "end": 15,
+        "answer": "upper half"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 43,
+    "gt_step": 3,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 22,
+    "predicted_agent": "Orchestrator (-> WebSurfer)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 51,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 25,
+        "answer": "lower half"
+      },
+      {
+        "start": 13,
+        "end": 25,
+        "answer": ""
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "answer": ""
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 44,
+    "gt_step": 8,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 11,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 16,
+        "answer": ""
+      },
+      {
+        "start": 9,
+        "end": 16,
+        "answer": ""
+      },
+      {
+        "start": 9,
+        "end": 12,
+        "answer": ""
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 45,
+    "gt_step": 18,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 3,
+    "predicted_agent": "Orchestrator (-> WebSurfer)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 39,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 19,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 9,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": ""
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 46,
+    "gt_step": 14,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 31,
+    "predicted_agent": "Orchestrator (termination condition)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 31,
+        "answer": ""
+      },
+      {
+        "start": 16,
+        "end": 31,
+        "answer": ""
+      },
+      {
+        "start": 24,
+        "end": 31,
+        "answer": ""
+      },
+      {
+        "start": 28,
+        "end": 31,
+        "answer": ""
+      },
+      {
+        "start": 30,
+        "end": 31,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 47,
+    "gt_step": 12,
+    "gt_agent": "Assistant",
+    "predicted_step": 0,
+    "predicted_agent": "human",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 15,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 48,
+    "gt_step": 29,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 18,
+    "predicted_agent": "Orchestrator (-> WebSurfer)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 31,
+        "answer": "lower half"
+      },
+      {
+        "start": 16,
+        "end": 31,
+        "answer": ""
+      },
+      {
+        "start": 16,
+        "end": 23,
+        "answer": ""
+      },
+      {
+        "start": 16,
+        "end": 19,
+        "answer": ""
+      },
+      {
+        "start": 18,
+        "end": 19,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 49,
+    "gt_step": 8,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 73,
+    "predicted_agent": "Assistant",
+    "n_queries": 7,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 128,
+        "answer": "lower half"
+      },
+      {
+        "start": 65,
+        "end": 128,
+        "answer": ""
+      },
+      {
+        "start": 65,
+        "end": 96,
+        "answer": ""
+      },
+      {
+        "start": 65,
+        "end": 80,
+        "answer": ""
+      },
+      {
+        "start": 73,
+        "end": 80,
+        "answer": ""
+      },
+      {
+        "start": 73,
+        "end": 76,
+        "answer": "upper half"
+      },
+      {
+        "start": 73,
+        "end": 74,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 50,
+    "gt_step": 24,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 18,
+    "predicted_agent": "Orchestrator (termination condition)",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 18,
+        "answer": ""
+      },
+      {
+        "start": 10,
+        "end": 18,
+        "answer": ""
+      },
+      {
+        "start": 15,
+        "end": 18,
+        "answer": ""
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 51,
+    "gt_step": 12,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 16,
+    "predicted_agent": "WebSurfer",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 19,
+        "answer": "lower half"
+      },
+      {
+        "start": 10,
+        "end": 19,
+        "answer": ""
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "answer": ""
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "answer": "upper half"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 52,
+    "gt_step": 30,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 27,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 5,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 48,
+        "answer": ""
+      },
+      {
+        "start": 25,
+        "end": 48,
+        "answer": ""
+      },
+      {
+        "start": 25,
+        "end": 36,
+        "answer": ""
+      },
+      {
+        "start": 25,
+        "end": 30,
+        "answer": ""
+      },
+      {
+        "start": 25,
+        "end": 27,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 53,
+    "gt_step": 50,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 11,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 6,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 68,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 34,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 17,
+        "answer": "lower half"
+      },
+      {
+        "start": 9,
+        "end": 17,
+        "answer": "upper half"
+      },
+      {
+        "start": 9,
+        "end": 13,
+        "answer": "upper half"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 54,
+    "gt_step": 22,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 11,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 7,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 105,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 52,
+        "answer": ""
+      },
+      {
+        "start": 0,
+        "end": 26,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 13,
+        "answer": ""
+      },
+      {
+        "start": 7,
+        "end": 13,
+        "answer": ""
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "answer": "upper half"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "trace_id": 55,
+    "gt_step": 8,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 60,
+    "predicted_agent": "Orchestrator (-> WebSurfer)",
+    "n_queries": 6,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 73,
+        "answer": ""
+      },
+      {
+        "start": 37,
+        "end": 73,
+        "answer": ""
+      },
+      {
+        "start": 56,
+        "end": 73,
+        "answer": ""
+      },
+      {
+        "start": 56,
+        "end": 64,
+        "answer": ""
+      },
+      {
+        "start": 56,
+        "end": 60,
+        "answer": ""
+      },
+      {
+        "start": 59,
+        "end": 60,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 56,
+    "gt_step": 25,
+    "gt_agent": "Orchestrator",
+    "predicted_step": 68,
+    "predicted_agent": "WebSurfer",
+    "n_queries": 6,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 94,
+        "answer": "lower half"
+      },
+      {
+        "start": 48,
+        "end": 94,
+        "answer": ""
+      },
+      {
+        "start": 48,
+        "end": 71,
+        "answer": ""
+      },
+      {
+        "start": 60,
+        "end": 71,
+        "answer": ""
+      },
+      {
+        "start": 66,
+        "end": 71,
+        "answer": "upper half"
+      },
+      {
+        "start": 66,
+        "end": 68,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 57,
+    "gt_step": 12,
+    "gt_agent": "WebSurfer",
+    "predicted_step": 40,
+    "predicted_agent": "Orchestrator (thought)",
+    "n_queries": 6,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 43,
+        "answer": "lower half"
+      },
+      {
+        "start": 22,
+        "end": 43,
+        "answer": ""
+      },
+      {
+        "start": 33,
+        "end": 43,
+        "answer": ""
+      },
+      {
+        "start": 39,
+        "end": 43,
+        "answer": ""
+      },
+      {
+        "start": 39,
+        "end": 41,
+        "answer": "upper half"
+      },
+      {
+        "start": 39,
+        "end": 40,
+        "answer": ""
+      }
+    ]
+  }
+]

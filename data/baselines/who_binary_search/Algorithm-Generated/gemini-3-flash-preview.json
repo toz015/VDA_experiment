@@ -1,0 +1,3282 @@
+[
+  {
+    "trace_id": 0,
+    "gt_step": 1,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 1,
+    "gt_step": 3,
+    "gt_agent": "DataVerification_Expert",
+    "predicted_step": 5,
+    "predicted_agent": "DataVerification_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 2,
+    "gt_step": 0,
+    "gt_agent": "WebServing_Expert",
+    "predicted_step": 5,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 3,
+    "gt_step": 1,
+    "gt_agent": "Probability_Expert",
+    "predicted_step": 3,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "lower half"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 4,
+    "gt_step": 0,
+    "gt_agent": "YouTubeDownload_Expert",
+    "predicted_step": 7,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 5,
+    "gt_step": 5,
+    "gt_agent": "PythonProgramming_Expert",
+    "predicted_step": 4,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 6,
+    "gt_step": 2,
+    "gt_agent": "ProblemSolving_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "ImageProcessing_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 8,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 7,
+    "gt_step": 0,
+    "gt_agent": "Geometry_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "Geometry_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 8,
+    "gt_step": 1,
+    "gt_agent": "Tizin_Translation_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Tizin_Translation_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 9,
+    "gt_step": 1,
+    "gt_agent": "Narration_Expert",
+    "predicted_step": 4,
+    "predicted_agent": "Narration_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 10,
+    "gt_step": 0,
+    "gt_agent": "TextExtraction_Expert",
+    "predicted_step": 3,
+    "predicted_agent": "DataManipulation_Expert",
+    "n_queries": 2,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 11,
+    "gt_step": 8,
+    "gt_agent": "AnimalBehavior_Expert",
+    "predicted_step": 7,
+    "predicted_agent": "Ornithology_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 12,
+    "gt_step": 3,
+    "gt_agent": "Paintball_Expert",
+    "predicted_step": 3,
+    "predicted_agent": "Paintball_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 13,
+    "gt_step": 4,
+    "gt_agent": "Marathon_Expert",
+    "predicted_step": 4,
+    "predicted_agent": "Marathon_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "lower half"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 14,
+    "gt_step": 1,
+    "gt_agent": "Literary_Analysis_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "NorseMythology_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 15,
+    "gt_step": 5,
+    "gt_agent": "ScientificPaperAnalysis_Expert",
+    "predicted_step": 6,
+    "predicted_agent": "ScientificPaperAnalysis_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 16,
+    "gt_step": 8,
+    "gt_agent": "DataAnalysis_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 17,
+    "gt_step": 5,
+    "gt_agent": "AcademicPublication_Expert",
+    "predicted_step": 5,
+    "predicted_agent": "AcademicPublication_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 18,
+    "gt_step": 3,
+    "gt_agent": "BingAPI_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "BingAPI_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 19,
+    "gt_step": 5,
+    "gt_agent": "Validation_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "AlgorithmDesign_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 20,
+    "gt_step": 4,
+    "gt_agent": "Statistics_Expert",
+    "predicted_step": 7,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 21,
+    "gt_step": 1,
+    "gt_agent": "Statistics_Expert",
+    "predicted_step": 5,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 22,
+    "gt_step": 3,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 5,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 8,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 8,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 23,
+    "gt_step": 1,
+    "gt_agent": "Cubing_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Cubing_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 24,
+    "gt_step": 3,
+    "gt_agent": "DataAnalysis_Expert",
+    "predicted_step": 4,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 25,
+    "gt_step": 2,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "AnalyticalReasoning_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 26,
+    "gt_step": 5,
+    "gt_agent": "Validation_Expert",
+    "predicted_step": 5,
+    "predicted_agent": "Validation_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 27,
+    "gt_step": 0,
+    "gt_agent": "Lyrics_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "Lyrics_Expert",
+    "n_queries": 2,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 28,
+    "gt_step": 1,
+    "gt_agent": "Filmography_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Filmography_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 29,
+    "gt_step": 1,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 30,
+    "gt_step": 1,
+    "gt_agent": "Mesopotamian_Number_Systems_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Mesopotamian_Number_Systems_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 31,
+    "gt_step": 5,
+    "gt_agent": "Validation_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "Validation_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 32,
+    "gt_step": 1,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "Grocery_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 33,
+    "gt_step": 0,
+    "gt_agent": "PythonDebugging_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "PythonDebugging_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 34,
+    "gt_step": 0,
+    "gt_agent": "PythonDebugging_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "PythonDebugging_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 35,
+    "gt_step": 5,
+    "gt_agent": "MartialArts_Expert",
+    "predicted_step": 3,
+    "predicted_agent": "NYC_Local_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 36,
+    "gt_step": 7,
+    "gt_agent": "Chess_Expert",
+    "predicted_step": 8,
+    "predicted_agent": "Chess_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 8,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 8,
+        "answer": "lower half"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 37,
+    "gt_step": 7,
+    "gt_agent": "Reviews_Expert",
+    "predicted_step": 7,
+    "predicted_agent": "Reviews_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 8,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 8,
+        "answer": "lower half"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 38,
+    "gt_step": 6,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 3,
+    "predicted_agent": "Fitness_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "lower half"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 39,
+    "gt_step": 3,
+    "gt_agent": "WomenInComputerScienceHistory_Expert",
+    "predicted_step": 7,
+    "predicted_agent": "WomenInComputerScienceHistory_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 8,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 8,
+        "answer": "lower half"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 40,
+    "gt_step": 1,
+    "gt_agent": "DataExtraction_Expert",
+    "predicted_step": 3,
+    "predicted_agent": "DataExtraction_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 41,
+    "gt_step": 0,
+    "gt_agent": "FinancialData_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 42,
+    "gt_step": 4,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "VideoContentAnalysis_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 43,
+    "gt_step": 3,
+    "gt_agent": "Culinary_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "TranscriptionVerification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "lower half"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 44,
+    "gt_step": 3,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "OpenCV_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 45,
+    "gt_step": 8,
+    "gt_agent": "Validation_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Validation_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 46,
+    "gt_step": 1,
+    "gt_agent": "BiblicalScholar_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "BiblicalScholar_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 47,
+    "gt_step": 0,
+    "gt_agent": "PythonDebugging_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "PythonDebugging_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 48,
+    "gt_step": 1,
+    "gt_agent": "DataVerification_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "MarioKart8Deluxe_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 49,
+    "gt_step": 0,
+    "gt_agent": "PythonDebugging_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "PythonDebugging_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 50,
+    "gt_step": 4,
+    "gt_agent": "HistoricalWeatherData_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "HistoricalWeatherData_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 51,
+    "gt_step": 0,
+    "gt_agent": "Excel_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 52,
+    "gt_step": 6,
+    "gt_agent": "BenAndJerrysFlavors_Expert",
+    "predicted_step": 3,
+    "predicted_agent": "WebServing_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 8,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 53,
+    "gt_step": 4,
+    "gt_agent": "FilmCritic_Expert",
+    "predicted_step": 4,
+    "predicted_agent": "FilmCritic_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 54,
+    "gt_step": 8,
+    "gt_agent": "Research_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 55,
+    "gt_step": 8,
+    "gt_agent": "Corporate_Governance_Expert",
+    "predicted_step": 8,
+    "predicted_agent": "Corporate_Governance_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 56,
+    "gt_step": 3,
+    "gt_agent": "DataAnalysis_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "Financial_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 57,
+    "gt_step": 6,
+    "gt_agent": "InformationVerification_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 58,
+    "gt_step": 1,
+    "gt_agent": "Behavioral_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Behavioral_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 59,
+    "gt_step": 1,
+    "gt_agent": "VideoContentAnalysis_Expert",
+    "predicted_step": 7,
+    "predicted_agent": "VideoContentAnalysis_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 60,
+    "gt_step": 2,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "lower half"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 61,
+    "gt_step": 0,
+    "gt_agent": "Library_Database_Expert",
+    "predicted_step": 6,
+    "predicted_agent": "Library_Database_Expert",
+    "n_queries": 2,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "lower half"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 62,
+    "gt_step": 5,
+    "gt_agent": "Federico_Lauria_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "Federico_Lauria_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 63,
+    "gt_step": 8,
+    "gt_agent": "DataVerification_Expert",
+    "predicted_step": 7,
+    "predicted_agent": "Historian_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 64,
+    "gt_step": 1,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 2,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 65,
+    "gt_step": 1,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 2,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 66,
+    "gt_step": 1,
+    "gt_agent": "PublicationData_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "PublicationData_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 67,
+    "gt_step": 1,
+    "gt_agent": "SpeciesSightingsData_Expert",
+    "predicted_step": 8,
+    "predicted_agent": "SpeciesSightingsData_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 68,
+    "gt_step": 1,
+    "gt_agent": "VideoContentAnalysis_Expert",
+    "predicted_step": 5,
+    "predicted_agent": "VideoContentAnalysis_Expert",
+    "n_queries": 2,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 5,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 69,
+    "gt_step": 1,
+    "gt_agent": "VideoAnalysis_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "VideoAnalysis_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 70,
+    "gt_step": 0,
+    "gt_agent": "PythonDebugging_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "PythonDebugging_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 71,
+    "gt_step": 6,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 6,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 7,
+        "answer": "lower half"
+      },
+      {
+        "start": 4,
+        "end": 7,
+        "answer": "lower half"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 72,
+    "gt_step": 2,
+    "gt_agent": "Validation_Expert",
+    "predicted_step": 8,
+    "predicted_agent": "DataExtraction_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 73,
+    "gt_step": 8,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 5,
+    "predicted_agent": "DataAnalysis_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 74,
+    "gt_step": 6,
+    "gt_agent": "Geometry_Expert",
+    "predicted_step": 6,
+    "predicted_agent": "Geometry_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 75,
+    "gt_step": 5,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 5,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 8,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 8,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 76,
+    "gt_step": 0,
+    "gt_agent": "DataAnalysis_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "DataAnalysis_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 77,
+    "gt_step": 4,
+    "gt_agent": "ModelEvaluation_Interpretation_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 78,
+    "gt_step": 8,
+    "gt_agent": "API_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "API_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 79,
+    "gt_step": 1,
+    "gt_agent": "MilitaryHistory_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 80,
+    "gt_step": 8,
+    "gt_agent": "InformationExtraction_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "InformationExtraction_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 81,
+    "gt_step": 1,
+    "gt_agent": "WebDevelopment_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "GraphicDesign_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 82,
+    "gt_step": 4,
+    "gt_agent": "ArtHistory_Expert",
+    "predicted_step": 7,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 83,
+    "gt_step": 0,
+    "gt_agent": "ISBNCheckDigit_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "ISBNCheckDigit_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 84,
+    "gt_step": 3,
+    "gt_agent": "WebServing_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "WebServing_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 85,
+    "gt_step": 5,
+    "gt_agent": "CorporateHistory_IPOs_MondayCom_Expert",
+    "predicted_step": 5,
+    "predicted_agent": "CorporateHistory_IPOs_MondayCom_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 7,
+        "answer": "lower half"
+      },
+      {
+        "start": 4,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 86,
+    "gt_step": 8,
+    "gt_agent": "Blu-Ray_Expert",
+    "predicted_step": 6,
+    "predicted_agent": "Data_Analysis_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 87,
+    "gt_step": 3,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 4,
+    "predicted_agent": "WebServing_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "lower half"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 88,
+    "gt_step": 1,
+    "gt_agent": "Music_Critic_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Music_Critic_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 8,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 89,
+    "gt_step": 4,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 4,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 7,
+        "answer": "lower half"
+      },
+      {
+        "start": 4,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 90,
+    "gt_step": 4,
+    "gt_agent": "Locomotive_Expert",
+    "predicted_step": 4,
+    "predicted_agent": "Locomotive_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 7,
+        "answer": "lower half"
+      },
+      {
+        "start": 4,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 91,
+    "gt_step": 5,
+    "gt_agent": "MusicTheory_Expert",
+    "predicted_step": 4,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 92,
+    "gt_step": 4,
+    "gt_agent": "AlgorithmDesign_Expert",
+    "predicted_step": 4,
+    "predicted_agent": "AlgorithmDesign_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 93,
+    "gt_step": 1,
+    "gt_agent": "Data_Collection_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Data_Collection_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 94,
+    "gt_step": 0,
+    "gt_agent": "PythonDebugging_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "PythonDebugging_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 95,
+    "gt_step": 1,
+    "gt_agent": "DataExtraction_Expert",
+    "predicted_step": 6,
+    "predicted_agent": "DataVerification_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 96,
+    "gt_step": 2,
+    "gt_agent": "Tickets_Pricing_Expert",
+    "predicted_step": 3,
+    "predicted_agent": "Tickets_Pricing_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "lower half"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 97,
+    "gt_step": 7,
+    "gt_agent": "Poetry_Expert",
+    "predicted_step": 7,
+    "predicted_agent": "Poetry_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 98,
+    "gt_step": 0,
+    "gt_agent": "JSON_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "JSON_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 99,
+    "gt_step": 2,
+    "gt_agent": "Polish_TV_Series_Expert",
+    "predicted_step": 3,
+    "predicted_agent": "Polish_TV_Series_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 100,
+    "gt_step": 2,
+    "gt_agent": "HawaiiRealEstate_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "HawaiiRealEstate_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "lower half"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 101,
+    "gt_step": 0,
+    "gt_agent": "PythonDebugging_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "PythonDebugging_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 102,
+    "gt_step": 1,
+    "gt_agent": "WaybackMachine_Expert",
+    "predicted_step": 6,
+    "predicted_agent": "WaybackMachine_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 103,
+    "gt_step": 1,
+    "gt_agent": "Debugging_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "JSON_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 3,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 104,
+    "gt_step": 1,
+    "gt_agent": "Data_Retrieval_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "PopulationData_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 105,
+    "gt_step": 5,
+    "gt_agent": "WebServing_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "ResearchFunding_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 106,
+    "gt_step": 2,
+    "gt_agent": "Culinary_Awards_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 107,
+    "gt_step": 0,
+    "gt_agent": "DataAnalysis_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 8,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 108,
+    "gt_step": 1,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 109,
+    "gt_step": 6,
+    "gt_agent": "Boggle_Board_Expert",
+    "predicted_step": 6,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 110,
+    "gt_step": 5,
+    "gt_agent": "Clinical_Trial_Data_Analysis_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 111,
+    "gt_step": 9,
+    "gt_agent": "Neurology_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "Neurology_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 112,
+    "gt_step": 8,
+    "gt_agent": "Vegan_Food_Expert",
+    "predicted_step": 5,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 113,
+    "gt_step": 2,
+    "gt_agent": "WikipediaHistory_Expert",
+    "predicted_step": 7,
+    "predicted_agent": "WikipediaHistory_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 114,
+    "gt_step": 5,
+    "gt_agent": "DataVerification_Expert",
+    "predicted_step": 4,
+    "predicted_agent": "Fashion_Vogue_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 8,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "lower half"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 115,
+    "gt_step": 3,
+    "gt_agent": "DataVerification_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "Gaming_Awards_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 8,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 116,
+    "gt_step": 1,
+    "gt_agent": "GIS_DataAnalysis_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "GIS_DataAnalysis_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 117,
+    "gt_step": 7,
+    "gt_agent": "DataAnalysis_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 118,
+    "gt_step": 0,
+    "gt_agent": "Debugging_Problem_Solving_Expert",
+    "predicted_step": 0,
+    "predicted_agent": "Debugging_Problem_Solving_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 119,
+    "gt_step": 1,
+    "gt_agent": "Verification_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "Computer_terminal",
+    "n_queries": 2,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 5,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 120,
+    "gt_step": 2,
+    "gt_agent": "Movie_Expert",
+    "predicted_step": 2,
+    "predicted_agent": "Movie_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 121,
+    "gt_step": 3,
+    "gt_agent": "Church_Historian_Expert",
+    "predicted_step": 9,
+    "predicted_agent": "Church_Historian_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 122,
+    "gt_step": 4,
+    "gt_agent": "MerriamWebsterWordOfTheDay_Historian_Expert",
+    "predicted_step": 8,
+    "predicted_agent": "Verification_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "answer": "lower half"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "answer": "upper half"
+      }
+    ]
+  },
+  {
+    "trace_id": 123,
+    "gt_step": 2,
+    "gt_agent": "Research_Expert",
+    "predicted_step": 5,
+    "predicted_agent": "VerificationExpert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 6,
+        "answer": "lower half"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "answer": "upper half"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 124,
+    "gt_step": 1,
+    "gt_agent": "GameTheory_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "GameTheory_Expert",
+    "n_queries": 3,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  },
+  {
+    "trace_id": 125,
+    "gt_step": 8,
+    "gt_agent": "WebServing_Expert",
+    "predicted_step": 1,
+    "predicted_agent": "WebServing_Expert",
+    "n_queries": 4,
+    "raw_responses": [
+      {
+        "start": 0,
+        "end": 9,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 4,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 2,
+        "answer": "upper half"
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "answer": "lower half"
+      }
+    ]
+  }
+]
