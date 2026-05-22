@@ -92,6 +92,47 @@ AG & $126$ & $38.1\%$ & $27.0\%$ & $19.0\%$ & $33.3\%$ & $34.9\%$ & $30.2\%$ & $
 \end{tabular}
 \end{table}
 
+\begin{table}[h]
+\centering
+\small
+\caption{Step-attribution accuracy of the three Who\&When-paper judging
+methods, run under the same $K = 3$ LLM ensemble and the same in-range
+denominators as Table~1 (HC $n = 55$, AG $n = 126$). Per-LLM columns are
+the single-discriminator accuracy under that judging method; Ensemble
+column aggregates the three LLMs (aggregator definitions in text below).
+\textbf{Bold} marks the best ensemble per subset.}
+\label{tab:who-baselines}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{llcccc}
+\toprule
+Method & Subset & Gemini & Qwen & GPT-OSS & Ensemble \\
+\midrule
+\multirow{2}{*}{step-by-step}  & HC & $20.0\%$ & $12.7\%$ & $18.2\%$ & $\mathbf{21.8\%}$ \\
+                                & AG & $34.9\%$ & $31.7\%$ & $15.1\%$ & $31.7\%$ \\
+\midrule
+\multirow{2}{*}{all-at-once}   & HC & $\phantom{0}3.6\%$ & $\phantom{0}9.1\%$ & $\phantom{0}3.6\%$ & $\phantom{0}1.8\%$ \\
+                                & AG & $34.9\%$ & $19.8\%$ & $19.8\%$ & $24.6\%$ \\
+\midrule
+\multirow{2}{*}{binary-search} & HC & $20.0\%$ & $14.5\%$ & $\phantom{0}5.5\%$ & $16.4\%$ \\
+                                & AG & $38.1\%$ & $12.7\%$ & $26.2\%$ & $\mathbf{36.5\%}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Comparison to Who\&When baselines.}
+Table~\ref{tab:who-baselines} runs the three Who\&When-paper judging
+methods under the same $K = 3$ LLM ensemble used by Power-VCG. Aggregators
+across the 3 LLMs are: \emph{step-by-step} uses first-Yes majority with
+threshold $M^\star$ tuned per subset ($M^\star = 3$ on HC, $M^\star = 2$
+on AG); \emph{all-at-once} and \emph{binary-search} use mode-of-$3$ over
+the per-LLM predicted step (tiebreak: smallest step), the same untuned
+aggregator on both subsets. The best Who\&When baseline matches Power-VCG
+only on AG (binary-search mode-of-$3$ ties at $36.5\%$), and even then
+the best aggregator differs across subsets. On HC, all three baselines
+trail Power-VCG, and all-at-once collapses to $1.8\%$ on the long-trace
+regime. Power-VCG reaches its pooled $32.6\%$ with a single $T$-adaptive
+kernel selector and no per-subset hyperparameter switch.
+
 \paragraph{Why a kernel family rather than a single kernel.}
 Two empirical observations motivated the family:
 \begin{enumerate}[nosep, leftmargin=*]
