@@ -1,0 +1,22 @@
+{
+  "_comment": "K=5 delta: 2 new discriminators (D4 = DeepSeek V3.2, D5 = Gemini 2.5 Flash) on top of the existing K=3 hybrid_v2 reports. Run this config alone, output to <subset>_hybrid_v2_d4d5/, then merge with the existing K=3 dir via scripts/merge_theta_hat.py to produce <subset>_hybrid_v2_k5/. Both confirmed accessible via Vertex (smoke test 2026-05-29). Gemini 2.5 Flash uses thinking_budget=0 (matches existing Gemini 3 Flash config); the discriminator output is a single A/B label so extended thinking adds latency without measurable signal gain.",
+  "discriminators": [
+    {
+      "provider": "vertex_maas",
+      "model": "deepseek-ai/deepseek-v3.2-maas",
+      "project": "llm-applications-490420",
+      "location": "global",
+      "temperature": 0.2,
+      "max_completion_tokens": 1024
+    },
+    {
+      "provider": "vertex_json",
+      "model": "gemini-2.5-flash",
+      "project": "llm-applications-490420",
+      "location": "global",
+      "temperature": 0.2,
+      "max_output_tokens": 1024,
+      "thinking_budget": 0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "_comment": "Single-discriminator config: Qwen3-235B-A22B-Instruct (MoE). Intended use: replace D3 (DeepSeek V3.2) in the K=5 ensemble after generating reports here and merging via scripts/merge_theta_hat.py. Larger Qwen variant; same vertex_maas backend as the existing Qwen3-next-80B (D1). Same prompt format, no setup risk if MaaS is enabled on the project.",
+  "discriminators": [
+    {
+      "provider": "vertex_maas",
+      "model": "qwen/qwen3-235b-a22b-instruct-2507-maas",
+      "project": "llm-applications-490420",
+      "location": "global",
+      "temperature": 0.2,
+      "max_completion_tokens": 1024
+    }
+  ]
+}

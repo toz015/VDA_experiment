@@ -135,7 +135,18 @@ def build_chat(spec: Dict) -> ChatModel:
 
 
 def load_subset_rows(subset: str) -> List[Dict]:
-    """Load HF subset, attach (trace_id, gt_step, gt_agent), filter mistake_step != None."""
+    """Load HF subset, attach (trace_id, gt_step, gt_agent), filter mistake_step != None.
+
+    Applies MISTAKE_STEP_OVERRIDES so the 3 Hand-Crafted traces whose upstream
+    `mistake_step` overflows `history` (full-history indices) are scored against
+    their recovered in-range step. The baselines iterate the full history, so the
+    override value (a full-history index) is the correct gt_step here.
+    """
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from vda_datasets.who_and_when import corrected_mistake_step
+
     from datasets import load_dataset
     ds = load_dataset("Kevin355/Who_and_When", subset)["train"]
     rows = []
@@ -146,7 +157,7 @@ def load_subset_rows(subset: str) -> List[Dict]:
         rows.append({
             **r,
             "_trace_id": tid,
-            "_gt_step": int(ms),
+            "_gt_step": corrected_mistake_step(subset, r.get("question_ID", ""), int(ms)),
             "_gt_agent": r["mistake_agent"],
         })
     return rows

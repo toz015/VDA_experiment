@@ -1,0 +1,22 @@
+{
+  "_comment": "K=7 delta: only the 2 new discriminators (D6, D7) on top of K=5. Run this config alone, output to <subset>_hybrid_v2_d6d7/, then merge with hybrid_v2_k5/ via scripts/merge_theta_hat.py to produce <subset>_hybrid_v2_k7/. Same pattern as delta_d4d5: re-uses prior work, only the new discriminators get queried.",
+  "discriminators": [
+    {
+      "provider": "vertex_json",
+      "model": "gemini-2.5-pro",
+      "project": "llm-applications-490420",
+      "location": "global",
+      "temperature": 0.2,
+      "max_output_tokens": 1024,
+      "thinking_budget": null
+    },
+    {
+      "provider": "vertex_maas",
+      "model": "meta/llama-4-maverick-17b-128e-instruct-maas",
+      "project": "llm-applications-490420",
+      "location": "global",
+      "temperature": 0.2,
+      "max_completion_tokens": 1024
+    }
+  ]
+}

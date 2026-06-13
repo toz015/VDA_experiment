@@ -16,6 +16,39 @@ ACTION_ROLES = frozenset({
     "assistant", "user",
 })
 
+# Upstream data fix: Kevin355/Who_and_When ships 3 Hand-Crafted traces whose
+# `mistake_step` indexes the original (longer) MagenticOne transcript and
+# overflows the condensed `history` it provides (mistake_step >= len(history)),
+# so they would be silently dropped. We recover the in-range full-history step
+# from each trace's `mistake_reason` + `mistake_agent`. Keyed by
+# (subset, question_ID) — some question_IDs appear in BOTH subsets (e.g.
+# HC trace 39 and AG trace 44 share '56137764...'), so the override must be
+# scoped to the originating subset to avoid leaking HC corrections into AG.
+# See memory: hc-three-out-of-range-traces.
+MISTAKE_STEP_OVERRIDES = {
+    "Hand-Crafted": {
+        # HC trace 25 (Assistant, Freon-12 density approximation calc): raw 51, T=28
+        "72c06643-a2fa-4186-aa5c-9ec33ae9b445": 24,
+        # HC trace 39 (WebSurfer, only action step; unrelated search result): raw 8, T=5
+        "56137764-b4e0-45b8-9c52-1866420c3df5": 4,
+        # HC trace 50 (WebSurfer, clicked current roster, not July 2023): raw 24, T=19
+        "a0c07678-e491-4bbc-8f0b-07405144218f": 15,
+    },
+    # AG: intentionally empty. No AG traces require an out-of-range override
+    # under the current Kevin355/Who_and_When data.
+}
+
+
+def corrected_mistake_step(subset: str, question_id: str, raw_mistake_step: int) -> int:
+    """Override known upstream out-of-range Who&When `mistake_step` labels.
+
+    Returns the recovered in-range full-history step for the curated cases
+    (keyed by (subset, question_ID)), else `raw_mistake_step` unchanged.
+    The subset argument prevents HC corrections from leaking into AG when
+    a question_ID appears in both subsets.
+    """
+    return MISTAKE_STEP_OVERRIDES.get(subset, {}).get(question_id, raw_mistake_step)
+
 
 @dataclass
 class WhoAndWhenTrace:
@@ -144,13 +177,16 @@ def load_who_and_when(
     traces = []
 
     for i, row in enumerate(ds["train"]):
+        mistake_step = corrected_mistake_step(
+            subset, row.get("question_ID", ""), int(row["mistake_step"])
+        )
         trace = WhoAndWhenTrace(
             trace_id=i,
             question=row["question"],
             ground_truth=row.get("groundtruth", row.get("ground_truth", "")),
             history=row["history"],
             mistake_agent=row["mistake_agent"],
-            mistake_step=int(row["mistake_step"]),
+            mistake_step=mistake_step,
             mistake_reason=row.get("mistake_reason", ""),
         )
         if action_only and trace.mistake_step_action is None:

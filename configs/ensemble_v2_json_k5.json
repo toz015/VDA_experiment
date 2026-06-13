@@ -1,0 +1,46 @@
+{
+  "_comment": "K=5 = current K=3 + Llama 3.3 70B + Mistral Large. Adds Meta and Mistral families to the existing Google/Alibaba/OpenAI lineup. Verify the exact MaaS model identifiers against Vertex Model Garden before running; vendor prefixes (meta/, mistralai/) follow Vertex's convention but the suffixes can shift.",
+  "discriminators": [
+    {
+      "provider": "vertex_json",
+      "model": "gemini-3-flash-preview",
+      "project": "llm-applications-490420",
+      "location": "global",
+      "temperature": 0.2,
+      "max_output_tokens": 1024,
+      "thinking_budget": 0
+    },
+    {
+      "provider": "vertex_maas",
+      "model": "qwen/qwen3-next-80b-a3b-instruct-maas",
+      "project": "llm-applications-490420",
+      "location": "global",
+      "temperature": 0.2,
+      "max_completion_tokens": 1024
+    },
+    {
+      "provider": "vertex_maas",
+      "model": "openai/gpt-oss-120b-maas",
+      "project": "llm-applications-490420",
+      "location": "global",
+      "temperature": 0.2,
+      "max_completion_tokens": 1024
+    },
+    {
+      "provider": "vertex_maas",
+      "model": "meta/llama-3.3-70b-instruct-maas",
+      "project": "llm-applications-490420",
+      "location": "global",
+      "temperature": 0.2,
+      "max_completion_tokens": 1024
+    },
+    {
+      "provider": "vertex_maas",
+      "model": "mistralai/mistral-large-2411-maas",
+      "project": "llm-applications-490420",
+      "location": "global",
+      "temperature": 0.2,
+      "max_completion_tokens": 1024
+    }
+  ]
+}
