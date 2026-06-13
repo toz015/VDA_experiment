@@ -911,7 +911,7 @@
   },
   {
     "trace_id": 25,
-    "gt_step": 51,
+    "gt_step": 24,
     "gt_agent": "Assistant",
     "predicted_step": 12,
     "predicted_agent": "WebSurfer",
@@ -1356,7 +1356,7 @@
   },
   {
     "trace_id": 39,
-    "gt_step": 8,
+    "gt_step": 4,
     "gt_agent": "WebSurfer",
     "predicted_step": 3,
     "predicted_agent": "Orchestrator (-> WebSurfer)",
@@ -1731,7 +1731,7 @@
   },
   {
     "trace_id": 50,
-    "gt_step": 24,
+    "gt_step": 15,
     "gt_agent": "WebSurfer",
     "predicted_step": 18,
     "predicted_agent": "Orchestrator (termination condition)",

@@ -1,0 +1,716 @@
+{
+  "subset": "Hand-Crafted",
+  "discriminators": [
+    "vertex/gemini-2.5-flash@T=0.0",
+    "vertex/gemini-2.5-flash-lite@T=0.0",
+    "openai/gpt-4o-mini@T=0.0"
+  ],
+  "K": 3,
+  "eps": 1e-06,
+  "created_at": "2026-04-23T07:48:31",
+  "traces": [
+    {
+      "trace_id": 2,
+      "T": 83,
+      "T_action": 19,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 1,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 4,
+      "T": 17,
+      "T_action": 3,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 2,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 6,
+      "T": 25,
+      "T_action": 6,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 1,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 7,
+      "T": 129,
+      "T_action": 28,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 0,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 8,
+      "T": 37,
+      "T_action": 9,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 1,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 9,
+      "T": 17,
+      "T_action": 4,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 3,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 10,
+      "T": 59,
+      "T_action": 11,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 0,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 11,
+      "T": 25,
+      "T_action": 6,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 0,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 14,
+      "T": 123,
+      "T_action": 28,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> FileSurfer)",
+        "FileSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "FileSurfer",
+      "mistake_step": 0,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 15,
+      "T": 33,
+      "T_action": 8,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> FileSurfer)",
+        "FileSurfer"
+      ],
+      "mistake_agent": "FileSurfer",
+      "mistake_step": 7,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 16,
+      "T": 121,
+      "T_action": 27,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> FileSurfer)",
+        "FileSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "Assistant",
+      "mistake_step": 18,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 18,
+      "T": 51,
+      "T_action": 11,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> FileSurfer)",
+        "FileSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 0,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 19,
+      "T": 29,
+      "T_action": 7,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 2,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 20,
+      "T": 113,
+      "T_action": 24,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 0,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 21,
+      "T": 130,
+      "T_action": 29,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "Websurfer",
+      "mistake_step": 5,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 22,
+      "T": 130,
+      "T_action": 29,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 7,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 23,
+      "T": 86,
+      "T_action": 19,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 0,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 24,
+      "T": 32,
+      "T_action": 7,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 1,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 26,
+      "T": 20,
+      "T_action": 4,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "Assistant",
+      "mistake_step": 3,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 30,
+      "T": 16,
+      "T_action": 3,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 2,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 31,
+      "T": 5,
+      "T_action": 1,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 0,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 33,
+      "T": 9,
+      "T_action": 2,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 1,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 34,
+      "T": 124,
+      "T_action": 26,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 8,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 35,
+      "T": 53,
+      "T_action": 12,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "Websurfer",
+      "mistake_step": 2,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 36,
+      "T": 21,
+      "T_action": 5,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 0,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 37,
+      "T": 13,
+      "T_action": 3,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 2,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 38,
+      "T": 93,
+      "T_action": 20,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 7,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 40,
+      "T": 129,
+      "T_action": 28,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> FileSurfer)",
+        "FileSurfer",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 1,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 41,
+      "T": 24,
+      "T_action": 5,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> FileSurfer)",
+        "FileSurfer"
+      ],
+      "mistake_agent": "FileSurfer",
+      "mistake_step": 0,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 42,
+      "T": 31,
+      "T_action": 6,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 3,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 44,
+      "T": 17,
+      "T_action": 4,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 1,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 47,
+      "T": 16,
+      "T_action": 3,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "Assistant",
+      "mistake_step": 2,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 49,
+      "T": 129,
+      "T_action": 28,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 1,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 51,
+      "T": 20,
+      "T_action": 4,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (termination condition)"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 2,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 55,
+      "T": 74,
+      "T_action": 16,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer",
+        "Orchestrator (-> Assistant)",
+        "Assistant"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 1,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trace_id": 57,
+      "T": 44,
+      "T_action": 10,
+      "agents": [
+        "human",
+        "Orchestrator (thought)",
+        "Orchestrator (-> WebSurfer)",
+        "WebSurfer"
+      ],
+      "mistake_agent": "WebSurfer",
+      "mistake_step": 2,
+      "fallback_counts": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

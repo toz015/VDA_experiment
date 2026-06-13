@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "data/reports/Algorithm-Generated_hybrid_v2_k5",
+    "data/reports/Algorithm-Generated_hybrid_v2_qwen3_235b"
+  ],
+  "K_per_source": [
+    5,
+    1
+  ],
+  "K_total": 6,
+  "n_traces": 126,
+  "skipped_trace_ids": []
+}

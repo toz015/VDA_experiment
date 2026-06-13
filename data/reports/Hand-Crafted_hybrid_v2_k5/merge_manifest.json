@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "data/reports/Hand-Crafted_hybrid_v2",
+    "data/reports/Hand-Crafted_hybrid_v2_d4d5"
+  ],
+  "K_per_source": [
+    3,
+    2
+  ],
+  "K_total": 5,
+  "n_traces": 58,
+  "skipped_trace_ids": []
+}

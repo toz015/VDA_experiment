@@ -1,0 +1,14 @@
+{
+  "subset": "Algorithm-Generated",
+  "report_dir": "/Users/wanghd/Desktop/Research/Dai/vda_experiment/data/reports/Algorithm-Generated_hybrid_v2",
+  "n_traces": 126,
+  "skipped": 0,
+  "R": 15,
+  "c_t": 0.5,
+  "eta_0": 0.3,
+  "eta_p": 0.7,
+  "omd_direction": "ascent",
+  "Acc_step": 0.2857142857142857,
+  "Acc_agent": 0.4603174603174603,
+  "Acc_joint": 0.20634920634920634
+}

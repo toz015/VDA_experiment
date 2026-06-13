@@ -1,0 +1,14 @@
+{
+  "subset": "Hand-Crafted",
+  "report_dir": "/Users/wanghd/Desktop/Research/Dai/vda_experiment/data/reports/Hand-Crafted_hybrid_v2",
+  "n_traces": 5,
+  "skipped": 0,
+  "R": 5,
+  "c_t": 0.5,
+  "eta_0": 0.3,
+  "eta_p": 0.7,
+  "omd_direction": "ascent",
+  "Acc_step": 0.0,
+  "Acc_agent": 0.2,
+  "Acc_joint": 0.0
+}
