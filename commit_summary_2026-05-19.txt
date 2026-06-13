@@ -1,0 +1,56 @@
+Generalise to power-kernel family + two-layer equilibrium + OMD diagnostic
+
+Generalise the L1-Huber mechanism from the 2026-05-17 update to a
+one-parameter family kappa_{c,p}(x) = 1 - min(|x|^p, c^p), p >= 1, which
+subsumes both L1-Huber (p=1) and the original squared kernel (p=2). A
+(p, c) scan identifies two operating points on Who&When: (p=1, c=0.05,
+eps=1e-6) for long traces (HC anchor, 23.6%) and (p=1.75, c=1.0,
+eps=0.10) for short traces (AG anchor, 36.5%). A smooth sigmoid selector
+over log(T) routes between them; T separates HC and AG with 3.6% error
+versus >=16% for six other within-trace statistics. Pooled accuracy on
+Who&When is 32.6%, beating Tong's R=5 OMD squared-kernel baseline by
++14.5pp on HC and +1.6pp on AG.
+
+Justify the R=0 (no OMD) canonical setup by a two-layer static
+equilibrium: DSIC at the report level (Clarke pivot payment is kernel-
+agnostic) and coordinate-wise Nash at the allocation level (Gauss-Seidel
+converged d* satisfies the joint M-estimator FOC at every step). Both
+proofs added to the research note.
+
+Empirically test OMD calibration with three objectives (payment ascent,
+allocation entropy ascent, top1-top2 margin ascent) at the AG operating
+point. All three degrade step accuracy (-4.0pp, -13.5pp, -3.2pp
+respectively). Per-trace diagnostic identifies a consensus-drift
+mechanism: gradient updates push allocation toward higher cross-
+discriminator consensus, which on AG diverges from the off-consensus
+mistake step. The same effect explains an earlier cross-trace payment
+prior finding (Qwen nominated over Gemini). Propose truth-aligned
+calibration as future work.
+
+New files:
+
+  vcg/allocation_power.py            Power-kernel Gauss-Seidel solver
+  vcg/payment_power.py               Power-kernel Clarke pivot payments
+  vcg/gradient_power.py              Power-kernel finite-diff gradient
+  vcg/pipeline_power.py              Full Phase 1b/2/3/4 with selectable p
+  vcg/gradient_concentration.py      Entropy- and margin-ascent OMD gradients
+
+  scripts/eps_sweep.py               Sanity check vs Tong's R=5 eps=0.10 baseline
+  scripts/scan_pc.py                 (p, c) grid scan on both subsets
+  scripts/regime_stats.py            Compare 7 within-trace separation statistics
+  scripts/kurtosis_diagnose.py       Detailed kurtosis vs T diagnostic
+  scripts/adaptive_kernel.py         Hard T threshold selector
+  scripts/adaptive_kernel_smooth.py  Smooth sigmoid selector
+  scripts/adaptive_kernel_combined.py  Smooth selector with log T + alpha * kurt
+  scripts/run_power.py               Power-VCG pipeline runner
+  scripts/run_power_v2.py            Runner with --omd-objective {payment,entropy,margin}
+  scripts/omd_diagnose.py            Single-trace OMD inspector
+  scripts/omd_find_changers.py       Identify AG traces flipped by OMD
+
+  research_note_v3_2026-05-17.tex    Updated research note (12 pages)
+  research_note_v3_2026-05-17.pdf
+
+  README_2026-05-19.md               Update note summarising changes since 2026-05-17
+
+Reproducibility: random seed 42 throughout; all reported numbers are
+deterministic. See README_2026-05-19.md for full reproduction commands.
